@@ -20,6 +20,8 @@ const inputData = {
     height: 40,
     absoluteX: 0,
     absoluteY: 100,
+    contentX: 0,
+    contentY: 0,
   },
 };
 const focusedInput = {
@@ -129,6 +131,8 @@ const mock = {
     Next: "KeyboardToolbar.Next",
     Done: "KeyboardToolbar.Done",
     Group: "KeyboardToolbar.Group",
+    HEIGHT: 42,
+    OFFSET: 0,
   }),
   KeyboardChatScrollView: ScrollView,
   KeyboardEffects: View,
